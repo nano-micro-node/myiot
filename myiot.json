@@ -1,0 +1,12 @@
+{
+  "package": "com.myiot.app",
+  "appName": "MyIoT",
+  "versionCode": 16,
+  "versionName": "0.1.0",
+  "filename": "myiot-v0.1.0-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/myiot-v0.1.0-release.apk",
+  "sha256": "4e8c3183c179bff81bb30a087fd3824c082dc0cc3a792253be5a9e11391b5948",
+  "sizeBytes": 18781925,
+  "builtAt": "2026-12-13T18:50:04Z",
+  "releaseNotes": "MyIoT v0.1.0 (build 16): GitHub OTA updates via myiot.json, multi-broker TCP/TLS/QUIC support, Background Always Active service, and standalone live dashboard."
+}
