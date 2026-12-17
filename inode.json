@@ -1,12 +1,12 @@
 {
-  "package": "ca.cgagnier.wlednativeandroid",
+  "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "filename": "inode-v0.1.0-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.0-release.apk",
-  "sha256": "fb2251c038d7f183bf50c890153d00968b9ab8ccc2c6cf3b0f31b40aa9f205a8",
-  "sizeBytes": 10176018,
-  "builtAt": "2026-12-17T04:46:17Z",
-  "releaseNotes": "iNode v0.1.0 initial release with expanded MQTT controls and in-app latest OTA updater"
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "filename": "inode-v0.1.1-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.1-release.apk",
+  "sha256": "7a2f82de9872d1a2a64ab9f08940b9ae356d549ffcbf7d35609994491050bef2",
+  "sizeBytes": 10323777,
+  "builtAt": "2026-12-17T09:09:30Z",
+  "releaseNotes": "iNode v0.1.1 release with release-build MQTT client R8 fix, expanded controls, and broker/update privacy"
 }
