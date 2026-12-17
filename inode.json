@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "filename": "inode-v0.1.1-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.1-release.apk",
-  "sha256": "7a2f82de9872d1a2a64ab9f08940b9ae356d549ffcbf7d35609994491050bef2",
-  "sizeBytes": 10323777,
-  "builtAt": "2026-12-17T09:09:30Z",
-  "releaseNotes": "iNode v0.1.1 release with release-build MQTT client R8 fix, expanded controls, and broker/update privacy"
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "filename": "inode-v0.1.2-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.2-release.apk",
+  "sha256": "37855052070afd5affb14c102722049efdfaf0bfdd24b3c110cc03568ade761d",
+  "sizeBytes": 10395876,
+  "builtAt": "2026-12-17T13:22:28Z",
+  "releaseNotes": "iNode v0.1.2 release with 14 MQTT control types, 70 device flavour presets with bespoke category icons, install-time preset seeding, and Settings Controls Demo & Presets browser"
 }
