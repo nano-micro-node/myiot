@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 4,
-  "versionName": "0.1.3",
-  "filename": "inode-v0.1.3-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.3-release.apk",
-  "sha256": "9320ad47cf55f41d8ea12a7ee554b5d8e48dd9358d9a96ab885b85b440f14a3d",
-  "sizeBytes": 10493948,
-  "builtAt": "2026-12-17T20:03:24Z",
-  "releaseNotes": "iNode v0.1.3 release with MQTT Dashboard default landing page, top header MQTT/mDNS switcher, Space & Group hierarchy, JSON controls Import/Export (Merge/Overwrite/Replace), and retained MQTT Info-Topic auto-discovery"
+  "versionCode": 5,
+  "versionName": "0.1.4",
+  "filename": "inode-v0.1.4-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.4-release.apk",
+  "sha256": "7238e19e9a7ea53ca710e5b338bb14a72378b95635fbb54e0602b33aa8690dd3",
+  "sizeBytes": 10496734,
+  "builtAt": "2026-12-18T17:10:16Z",
+  "releaseNotes": "iNode v0.1.4 release with single-button MQTT/mDNS header switcher, configurable 0-100 px Dashboard Control Gap (1 px step), and direct #index control reordering"
 }
