@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 6,
-  "versionName": "0.1.5",
-  "filename": "inode-v0.1.5-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.5-release.apk",
-  "sha256": "6225fc68caa787cc317d41094b996a29c3efa96774fe7022ae3954dbbfa95f06",
-  "sizeBytes": 10498075,
-  "builtAt": "2026-12-18T18:26:56Z",
-  "releaseNotes": "iNode 0.1.5: Top-right MQTT/mDNS switcher, centered iNode logo header with sidebar navigation, and 0-200 px App Screen Margin."
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "filename": "inode-v0.1.6-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.6-release.apk",
+  "sha256": "a07aae3003aeba24331afe9a91aa888e22b5ef355761a9d43261a12dd592e38f",
+  "sizeBytes": 10680208,
+  "builtAt": "2026-12-19T04:50:37Z",
+  "releaseNotes": "iNode v0.1.6: Sidebar 5 Dark and 5 Light themes, Hindi and Marathi live language switching, and full multi-language UI localization across mDNS, MQTT, Settings, Presets, Brokers, JSON tools, Software Update, and Widgets."
 }
