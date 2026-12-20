@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "filename": "inode-v0.1.6-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.6-release.apk",
-  "sha256": "a07aae3003aeba24331afe9a91aa888e22b5ef355761a9d43261a12dd592e38f",
-  "sizeBytes": 10680208,
-  "builtAt": "2026-12-19T04:50:37Z",
-  "releaseNotes": "iNode v0.1.6: Sidebar 5 Dark and 5 Light themes, Hindi and Marathi live language switching, and full multi-language UI localization across mDNS, MQTT, Settings, Presets, Brokers, JSON tools, Software Update, and Widgets."
+  "versionCode": 9,
+  "versionName": "0.1.8",
+  "filename": "inode-v0.1.8-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.8-release.apk",
+  "sha256": "ffc494b1a8d15c8690bebbff297d4421941eec813a1d6bffe91bddc4d90c163f",
+  "sizeBytes": 10833090,
+  "builtAt": "2026-12-20T07:56:06Z",
+  "releaseNotes": "iNode v0.1.8: Auto-fit, 67%, and 75% mobile dashboard tile widths with row packing, plus 546 categorized vector flavour icons (AA-UZ) and Select Flavour searchable grid picker."
 }
