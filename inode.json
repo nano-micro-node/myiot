@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 13,
-  "versionName": "0.2.1",
-  "filename": "inode-v0.2.1-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.2.1-release.apk",
-  "sha256": "00a289a9ec8b8b544e8127f5058c23aab8573529f596a2d4cac8d9fd5b426f23",
-  "sizeBytes": 11359885,
-  "builtAt": "2026-12-21T11:48:37Z",
-  "releaseNotes": "iNode v0.2.1: RBAC module with Ed25519 MQTT admin sync, per-user overrides and expiry, full service/ViewModel/widget/Quick Access enforcement, 6-locale Android and iOS localization, and iOS RBAC admin sheets with starter role templates."
+  "versionCode": 14,
+  "versionName": "0.2.2",
+  "filename": "inode-v0.2.2-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.2.2-release.apk",
+  "sha256": "990fe5274a57043a1c32628710cf9e5faee4908a14305b0358f07f117715de2d",
+  "sizeBytes": 11403307,
+  "builtAt": "2026-12-21T16:21:08Z",
+  "releaseNotes": "iNode v0.2.2: Unified Notification & Alert Manager across MQTT, mDNS, Geofencing, Rules, RBAC, and System modules with Room v21 persistent Alert Center / Inbox, unread badges, Read/Acknowledge, filters, OS push controls, iOS SwiftUI parity, and 6-locale localization."
 }
