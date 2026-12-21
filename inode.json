@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 10,
-  "versionName": "0.1.9",
-  "filename": "inode-v0.1.9-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.1.9-release.apk",
-  "sha256": "f60d3a3bec0004245f6a9a9b96b1ee803076a8310312000253cb87e6a9cc52bd",
-  "sizeBytes": 10947857,
-  "builtAt": "2026-12-20T10:55:32Z",
-  "releaseNotes": "iNode v0.1.9: Modular Geofencing & Live GPS Telemetry module with battery percentage and UTC timestamp MQTT publishing (gps/<deviceId>/data), live radar/MapKit zone overlays, circular Safe Zones, and customizable global or per-zone IN and OUT triggers (local notification, MQTT template publish, or dashboard MQTT control activation)."
+  "versionCode": 12,
+  "versionName": "0.2.0",
+  "filename": "inode-v0.2.0-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.2.0-release.apk",
+  "sha256": "4bf990a8814335a70d920560b378d722ae104175f741c328c658e52568f6b598",
+  "sizeBytes": 11229742,
+  "builtAt": "2026-12-21T08:48:01Z",
+  "releaseNotes": "iNode v0.2.0: Major release with Modular Automation Rules Engine (IF/ELSE IF/ELSE branch builder, nested AND/OR/NOT conditions, multi-command actions, Dry-Run Simulator, Room v19 Run Logs, JSON AST import/export), hardware-grade RTC Time & Schedule Triggers (Daily, 8-bit Weekly mask, Once, exact Date & Time), and Geofencing live family satellite/street/radar map upgrades."
 }
