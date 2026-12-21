@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 12,
-  "versionName": "0.2.0",
-  "filename": "inode-v0.2.0-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.2.0-release.apk",
-  "sha256": "4bf990a8814335a70d920560b378d722ae104175f741c328c658e52568f6b598",
-  "sizeBytes": 11229742,
-  "builtAt": "2026-12-21T08:48:01Z",
-  "releaseNotes": "iNode v0.2.0: Major release with Modular Automation Rules Engine (IF/ELSE IF/ELSE branch builder, nested AND/OR/NOT conditions, multi-command actions, Dry-Run Simulator, Room v19 Run Logs, JSON AST import/export), hardware-grade RTC Time & Schedule Triggers (Daily, 8-bit Weekly mask, Once, exact Date & Time), and Geofencing live family satellite/street/radar map upgrades."
+  "versionCode": 13,
+  "versionName": "0.2.1",
+  "filename": "inode-v0.2.1-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.2.1-release.apk",
+  "sha256": "00a289a9ec8b8b544e8127f5058c23aab8573529f596a2d4cac8d9fd5b426f23",
+  "sizeBytes": 11359885,
+  "builtAt": "2026-12-21T11:48:37Z",
+  "releaseNotes": "iNode v0.2.1: RBAC module with Ed25519 MQTT admin sync, per-user overrides and expiry, full service/ViewModel/widget/Quick Access enforcement, 6-locale Android and iOS localization, and iOS RBAC admin sheets with starter role templates."
 }
