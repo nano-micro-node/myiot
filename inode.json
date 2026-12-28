@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 14,
-  "versionName": "0.2.2",
-  "filename": "inode-v0.2.2-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v0.2.2-release.apk",
-  "sha256": "990fe5274a57043a1c32628710cf9e5faee4908a14305b0358f07f117715de2d",
-  "sizeBytes": 11403307,
-  "builtAt": "2026-12-21T16:21:08Z",
-  "releaseNotes": "iNode v0.2.2: Unified Notification & Alert Manager across MQTT, mDNS, Geofencing, Rules, RBAC, and System modules with Room v21 persistent Alert Center / Inbox, unread badges, Read/Acknowledge, filters, OS push controls, iOS SwiftUI parity, and 6-locale localization."
+  "versionCode": 50,
+  "versionName": "1.0.6",
+  "filename": "inode-v1.0.6-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v1.0.6-release.apk",
+  "sha256": "e379d57633157ba882da38fb810136af30a53a78637c2301927ac97e6813c59e",
+  "sizeBytes": 12448887,
+  "builtAt": "2026-12-28T19:04:25Z",
+  "releaseNotes": "iNode v1.0.6: Unified Kotlin Compose Multiplatform Shared UI (:sharedUi) across Android and Desktop, dead Desktop pane cleanup, iOS Keychain and PlatformBridge readiness, and full R8-minified release build."
 }
