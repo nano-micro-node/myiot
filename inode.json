@@ -1,12 +1,12 @@
 {
   "package": "com.inode.app",
   "appName": "iNode",
-  "versionCode": 50,
-  "versionName": "1.0.6",
-  "filename": "inode-v1.0.6-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v1.0.6-release.apk",
-  "sha256": "e379d57633157ba882da38fb810136af30a53a78637c2301927ac97e6813c59e",
+  "versionCode": 51,
+  "versionName": "1.0.7",
+  "filename": "inode-v1.0.7-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/nano-micro-node/myiot/main/inode-v1.0.7-release.apk",
+  "sha256": "fc957c033f790663868527d8849278a3f31477086828e1320ca7cde5c5f7c893",
   "sizeBytes": 12448887,
-  "builtAt": "2026-12-28T19:04:25Z",
-  "releaseNotes": "iNode v1.0.6: Unified Kotlin Compose Multiplatform Shared UI (:sharedUi) across Android and Desktop, dead Desktop pane cleanup, iOS Keychain and PlatformBridge readiness, and full R8-minified release build."
+  "builtAt": "2026-12-29T04:15:04Z",
+  "releaseNotes": "iNode v1.0.7: Fixed MQTT 5-second JobScheduler reschedule loop, replaced permanent partial wake lock with bounded transient lock, slowed watchdog to 15 min, deduplicated FGS notifications, added offline pause and immediate-disconnect backoff in MqttConnectionManager, added QUIC zero-read backoff, and replaced idle BLE Mesh 120ms polling with a wake signal."
 }
